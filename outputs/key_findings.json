@@ -1,0 +1,201 @@
+{
+  "q2": {
+    "policies": 1338,
+    "mean": 13270.422265141257,
+    "median": 9382.033,
+    "std": 12110.011236694001,
+    "min": 1121.8739,
+    "max": 63770.42801,
+    "total": 17755824.990759,
+    "skew": 1.5158796580240388
+  },
+  "q1": {
+    "mean_male": 13956.751177721893,
+    "mean_female": 12569.578843835347,
+    "median_male": 9369.61575,
+    "median_female": 9412.9625,
+    "pct_diff_mean": 11.035949184302819,
+    "welch_p": 0.03584101495601666,
+    "mannwhitney_p": 0.7286510894470093,
+    "smoker_pct_male": 23.5207100591716,
+    "smoker_pct_female": 17.371601208459214,
+    "smoker_share_chi2_p": 0.006548143503580696,
+    "male_nonsmoker": 8087.2,
+    "female_nonsmoker": 8762.3,
+    "male_smoker": 33042.01,
+    "female_smoker": 30679.0,
+    "count_male": 676,
+    "count_female": 662
+  },
+  "q3": {
+    "means": {
+      "northeast": 13406.38,
+      "northwest": 12417.58,
+      "southeast": 14735.41,
+      "southwest": 12346.94
+    },
+    "medians": {
+      "northeast": 10057.65,
+      "northwest": 8965.8,
+      "southeast": 9294.13,
+      "southwest": 8798.59
+    },
+    "highest_region": "southeast",
+    "lowest_region": "southwest",
+    "gap_pct": 19.344631139375412,
+    "anova_p": 0.03089335607049739,
+    "kruskal_p": 0.19232908072121002,
+    "kruskal_nonsmoker_p": 0.032856419477706546,
+    "kruskal_smoker_p": 0.01916438348453126,
+    "smoker_pct": {
+      "northeast": 20.68,
+      "northwest": 17.85,
+      "southeast": 25.0,
+      "southwest": 17.85
+    },
+    "avg_bmi": {
+      "northeast": 29.17,
+      "northwest": 29.2,
+      "southeast": 33.36,
+      "southwest": 30.6
+    }
+  },
+  "q4": {
+    "means": {
+      "0": 12365.98,
+      "1": 12731.17,
+      "2": 15073.56,
+      "3": 15355.32,
+      "4": 13850.66,
+      "5": 8786.04
+    },
+    "counts": {
+      "0": 574,
+      "1": 324,
+      "2": 240,
+      "3": 157,
+      "4": 25,
+      "5": 18
+    },
+    "kruskal_p": 1.8604847983610864e-05,
+    "spearman_rho": 0.13333894319168216,
+    "spearman_p": 9.846806132997314e-07,
+    "pearson_r": 0.06799822684790469
+  },
+  "q5": {
+    "means": {
+      "Underweight": 8852.2,
+      "Normal": 10409.34,
+      "Overweight": 10987.51,
+      "Obese": 15552.34
+    },
+    "counts": {
+      "Underweight": 20,
+      "Normal": 225,
+      "Overweight": 386,
+      "Obese": 707
+    },
+    "pearson_r": 0.19834096883362887,
+    "pearson_p": 2.4590855351167345e-13,
+    "spearman_rho": 0.11939590358331145,
+    "spearman_nonsmoker": 0.10513217579871394,
+    "spearman_nonsmoker_p": 0.0005929926905096423,
+    "spearman_smoker": 0.8342278262089077,
+    "spearman_smoker_p": 2.789393249174691e-72
+  },
+  "q6": {
+    "mean_smoker": 32050.23183153284,
+    "mean_nonsmoker": 8434.268297856204,
+    "median_smoker": 34456.348450000005,
+    "median_nonsmoker": 7345.4053,
+    "ratio": 3.800001458298317,
+    "mannwhitney_p": 5.270233444503571e-130,
+    "smokers": 274,
+    "nonsmokers": 1064,
+    "policy_share_pct": 20.47832585949178,
+    "spend_share_pct": 49.45849334745335,
+    "min_smoker": 12829.4551,
+    "max_nonsmoker": 36910.60803
+  },
+  "q7": {
+    "means": {
+      "18-29": 9182.49,
+      "30-39": 11738.78,
+      "40-49": 14399.2,
+      "50-59": 16495.23,
+      "60+": 21248.02
+    },
+    "medians": {
+      "18-29": 3213.62,
+      "30-39": 6082.4,
+      "40-49": 8606.22,
+      "50-59": 11729.68,
+      "60+": 14255.4
+    },
+    "counts": {
+      "18-29": 417,
+      "30-39": 257,
+      "40-49": 279,
+      "50-59": 271,
+      "60+": 114
+    },
+    "pearson_r": 0.29900819333064754,
+    "spearman_rho": 0.5343921337718459,
+    "age_min": 18,
+    "age_max": 64,
+    "slope_nonsmoker": 267.2489128311996,
+    "slope_smoker": 305.2376021098289,
+    "nonsmoker_means": {
+      "18-29": 4418.57,
+      "30-39": 6337.36,
+      "40-49": 9183.34,
+      "50-59": 12749.34,
+      "60+": 15232.71
+    },
+    "smoker_means": {
+      "18-29": 27518.04,
+      "30-39": 30271.25,
+      "40-49": 32654.72,
+      "50-59": 37508.75,
+      "60+": 40630.7
+    }
+  },
+  "q8": {
+    "nonsmoker_means": {
+      "Underweight": 5532.992453333333,
+      "Normal": 7685.656014,
+      "Overweight": 8257.961954996794,
+      "Obese": 8842.691547526689
+    },
+    "smoker_means": {
+      "Underweight": 18809.824979999998,
+      "Normal": 19942.2236414,
+      "Overweight": 22495.87416337838,
+      "Obese": 41557.98983986207
+    },
+    "nonsmoker_counts": {
+      "Underweight": 15,
+      "Normal": 175,
+      "Overweight": 312,
+      "Obese": 562
+    },
+    "smoker_counts": {
+      "Underweight": 5,
+      "Normal": 50,
+      "Overweight": 74,
+      "Obese": 145
+    },
+    "gap_obese_vs_normal_nonsmoker_pct": 15.05447981823622,
+    "normal_vs_nonsmoker_avg_pct": -8.875841476924373,
+    "smoker_obese_mean": 41557.98983986207,
+    "smoker_nonobese_mean": 21363.217015968992,
+    "smoker_obese_vs_nonobese_pct": 94.53057940102138
+  },
+  "correlation_with_charges": {
+    "age": 0.299,
+    "bmi": 0.198,
+    "children": 0.068,
+    "sex_male": 0.057,
+    "smoker_yes": 0.787
+  }
+}

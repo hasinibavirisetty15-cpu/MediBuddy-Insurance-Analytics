@@ -1,0 +1,67 @@
+{
+  "metrics": {
+    "model": "Ridge Regression (tuned, + engineered features)",
+    "test_r2": 0.8857003145692718,
+    "test_rmse": 4106.456078145977,
+    "test_mae": 2226.155821468559,
+    "train_r2": 0.8658707376265855,
+    "train_rmse": 4429.702023335947,
+    "cv_r2": 0.8651198235690749,
+    "cv_rmse": 4427.858627444444,
+    "cv_mae": 2404.3831743765836,
+    "baseline_test_r2": 0.7888523049204454,
+    "baseline_test_rmse": 5581.331744261826,
+    "baseline_test_mae": 3869.319569364635,
+    "mean_charge_test": 13211.773243470148,
+    "n_train": 1070,
+    "n_test": 268,
+    "mae_nonsmoker": 2412.0,
+    "mae_smoker": 1506.0
+  },
+  "best_params": {
+    "alpha": 1
+  },
+  "all_tuned_params": {
+    "Ridge Regression (tuned, + engineered features)": {
+      "alpha": 1
+    },
+    "Random Forest (tuned)": {
+      "n_estimators": 200,
+      "min_samples_split": 10,
+      "min_samples_leaf": 2,
+      "max_features": "sqrt",
+      "max_depth": 8
+    },
+    "Gradient Boosting (tuned)": {
+      "subsample": 0.6,
+      "n_estimators": 500,
+      "min_samples_leaf": 10,
+      "max_features": 0.5,
+      "max_depth": 1,
+      "learning_rate": 0.05
+    },
+    "HistGradientBoosting (tuned)": {
+      "min_samples_leaf": 5,
+      "max_leaf_nodes": 8,
+      "max_iter": 50,
+      "max_depth": 4,
+      "learning_rate": 0.1,
+      "l2_regularization": 0.1
+    }
+  },
+  "importance": {
+    "smoker": 1.423009131535787,
+    "bmi": 0.28420664577437166,
+    "age": 0.19413101345072523,
+    "children": 0.008876232767857203,
+    "region": 0.0013604434625938226,
+    "sex": -0.000274639269692271
+  },
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "cv_folds": 5,
+    "search_iterations_per_model": 30
+  },
+  "sklearn_version": "1.9.1"
+}
