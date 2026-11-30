@@ -67,3 +67,7 @@ The notebook, report, charts, tables, model, and JSON summaries already in this 
 The analysis covers eight questions about age, gender, region, dependents, BMI, smoking and policy charges. In this dataset, smoking status, BMI and age were the strongest signals associated with charges. The selected Ridge model achieved a test-set R² of about 0.886. These results describe associations in the available data and should not be read as causal claims.
 
 See the [notebook](notebooks/MediBuddy_Insurance_Analysis.ipynb) for the analysis and the [full report](reports/MediBuddy_Project_Report.pdf) for charts, methodology and limitations.
+
+## Project video
+
+[Watch the video submission on Google Drive](https://drive.google.com/file/d/1exKiEqDRnrnNjiTKUVrgVOZ2-KtA1flx/view?usp=sharing).
